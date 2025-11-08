@@ -1,0 +1,21 @@
+
+.sign{
+    background-color: green;
+}
+.card{
+    border-radius: 10px;
+    border: 5px solid black;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    left: 30%;
+    background-color: aquamarine;
+}
+.head{
+    position: relative;
+    left: 32%;
+}
+.body{
+    background-color: rgb(43, 144, 226);
+}
+
